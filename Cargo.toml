@@ -8,4 +8,4 @@ description = "A sliding window histogram data for metrics and telemetry"
 homepage = "https://vkrinitsyn.github.io/"
 repository = "https://github.com/vkrinitsyn/shim.git"
 documentation = "https://github.com/vkrinitsyn/shim.git"
-keywords = ["histogram", "sliding", "average", "mdeium", "timeframe"]
+keywords = ["histogram", "sliding", "average", "median", "timeframe"]
